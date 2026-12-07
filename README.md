@@ -25,3 +25,18 @@ UI・デザインは自由です。
 
 要件はちょっと異なりますが、こんな感じをイメージしています
 http://todomvc.com/examples/angularjs
+
+
+## 開発環境
+
+Node.js 20.19 以上（または 22.12 以上）が必要です。ビルドには Vite を使います。
+
+```sh
+npm install
+npm run dev      # 開発サーバー（http://localhost:5173）
+npm run build    # 型チェックして dist/ に出力
+npm run preview  # dist/ の内容を確認
+```
+
+- エントリーは `index.html` と `src/main.ts` です。
+- AngularJS と jQuery は npm から読み込みます。jQuery は `src/jquery-global.ts` で AngularJS より先に読み込み、`angular.element` が jQuery を使うようにしています。
